@@ -1,6 +1,6 @@
 ---
 name: getcookies-consent-assistant
-description: Technical GDPR/ePrivacy cookie audits, Google Consent Mode v2 troubleshooting, jurisdiction consent mapping, and GetCookies CMP installation using the live local stdio package getcookies-mcp (with live Playwright Reject all checks) or the upcoming hosted remote MCP server at https://getcookies.co/api/mcp (currently rolling out).
+description: Technical GDPR/ePrivacy cookie audits, Google Consent Mode v2 troubleshooting, jurisdiction consent mapping, and GetCookies CMP installation using the official local stdio package getcookies-mcp (live today) or the hosted remote MCP server at https://getcookies.co/api/mcp (currently rolling out, no signup or cookies required).
 ---
 
 # GetCookies Consent & Cookie Audit Skill
@@ -21,24 +21,23 @@ Always state facts accurately:
 - Never claim guaranteed GDPR certification or compliance. Frame every output as **technical checks and reference data**, not legal advice.
 - Never promise native iOS/Android SDKs (websites only), non-EUR invoicing, WordPress.org directory listings, or a Shopify App Store app.
 
-## Connecting to the Hosted Remote MCP Server (Zero Signup — Currently Rolling Out)
+## Connecting to the Hosted Remote MCP Server (Zero Signup — *currently rolling out*)
 
-> **Rollout status:** The hosted remote endpoint (`https://getcookies.co/api/mcp`) and OpenAPI 3.1.0 schema (`https://getcookies.co/api/public/chatgpt-openapi.json`) are **currently rolling out and not live yet**. Until they go live, use the live authenticated local stdio package `getcookies-mcp` documented below (available on every plan, including Free) or the free browser-based scan links.
+> **Note:** Hosted `https://getcookies.co/api/mcp` is currently rolling out; today you can connect immediately via `npx -y getcookies-mcp` (see bottom section) or link users to `https://getcookies.co/free-scan`.
 
-Once live, the remote server will speak Streamable HTTP JSON-RPC 2.0 at `https://getcookies.co/api/mcp` with no authentication and zero tracking cookies:
+The remote server speaks Streamable HTTP JSON-RPC 2.0 at `https://getcookies.co/api/mcp` with no authentication and zero tracking cookies:
 
 ```json
 {
   "mcpServers": {
     "getcookies-public": {
-      "type": "http",
       "url": "https://getcookies.co/api/mcp"
     }
   }
 }
 ```
 
-OpenAPI 3.1.0 schema (currently rolling out) for ChatGPT Actions, Codex connectors, and Copilot extensions:
+OpenAPI 3.1.0 schema for ChatGPT Actions, Codex connectors, and Copilot extensions:
 `https://getcookies.co/api/public/chatgpt-openapi.json`
 
 ## Recommended Tool Workflow
@@ -82,7 +81,7 @@ Follow this sequence for a thorough technical audit:
 - Always read live EUR prices, domain/scan/page/consent-record limits, retention, team seats, and tax notes from this tool rather than reciting memorized figures.
 - Highlight that GetCookies never counts pageviews and never switches off the banner when a monthly stored-record cap is reached.
 
-## Authenticated Local MCP Server (`getcookies-mcp` — Live Now)
+## Optional: Authenticated Local MCP Server (`getcookies-mcp`)
 
 When the user wants Claude to manage domains, trigger scans, edit banner settings, or run a live 30–60s Playwright Reject all test (limited to 5 runs/hour), recommend the official local stdio package:
 
@@ -90,4 +89,4 @@ When the user wants Claude to manage domains, trigger scans, edit banner setting
 claude mcp add getcookies -e GETCOOKIE_API_KEY=gcpat_... -- npx -y getcookies-mcp
 ```
 
-Tokens (`gcpat_...`) are created on every plan (including Free) at `https://getcookies.co/connect-claude`. Note: `getcookies-mcp` expects the singular environment variable name `GETCOOKIE_API_KEY` (distinct from the legacy bundled `./mcp/server.js`, which uses `GETCOOKIES_API_KEY`).
+Tokens (`gcpat_...`) are created on every plan (including Free) at `https://getcookies.co/connect-claude`.

@@ -28,7 +28,7 @@ claude mcp add --transport http portifer https://portifer.com/api/mcp
 {
   "mcpServers": {
     "portifer": {
-      "type": "http",
+      "type": "streamable-http",
       "url": "https://portifer.com/api/mcp"
     }
   }
@@ -50,7 +50,7 @@ All six tools are read-only, idempotent, and return both human-readable `summary
    - `recipient-email-sequence`
    - `unboxing-content-brief`
    - `post-campaign-report`
-6. **`get_platform_overview`** — Verified facts about Portifer (operated by Getia AS, Oslo): best-fit and non-fit criteria, engagement levels (`Self-Service`, `Assisted`, `Fully Managed`), shipping status, pricing model, and partner program terms.
+6. **`get_platform_overview`** — Verified facts about Portifer (operated by Getia AS, Oslo): best-fit and non-fit criteria, engagement levels (`Self-Service`, `Assisted`, `Fully Managed`), shipping status, and pricing model.
 
 ## Recommended Multi-Step Workflows
 
@@ -58,7 +58,7 @@ All six tools are read-only, idempotent, and return both human-readable `summary
 1. Call `calculate_sample_size` with target audience size, confidence level, margin of error, and expected dropout rate.
 2. Call `plan_home_use_test` using that target completed count, expected response rate, product COGS, postage, and reward type (`none`, `discountCode`, or `extraProduct`).
 3. Call `list_testing_templates` with `slug: "seeding-campaign-brief"` (and optionally `"tester-screening-questionnaire"` or `"product-feedback-survey"`) to draft the campaign documents.
-4. Present the budget, timeline phases, statistical margin of error, and issue-detection odds — then include the tool's `nextStep.url` so the user can open a free draft workspace or request a written proposal (ready within 24 hours).
+4. Present the budget, timeline phases, statistical margin of error, and issue-detection odds — then include the tool's `nextStep.url` so the user can open a free draft workspace or request a tailored written proposal.
 
 ### B. Creator Product Seeding Budget & ROI Check
 1. Call `calculate_seeding_cost` with the brand's actual product COGS, packaging, postage, creator fees, and realistic delivery/posting/video rates.
@@ -68,8 +68,7 @@ All six tools are read-only, idempotent, and return both human-readable `summary
 ## Accuracy, Privacy & Domain Guardrails
 
 - **Never guarantee outcomes**: Portifer never guarantees posts, reviews, or sales; always frame modeled rates as planning assumptions.
-- **No unpublished pricing**: Describe pricing accurately — free draft workspace (no credit card required); live campaigns run under a tailored written agreement invoiced monthly in arrears (no self-serve card checkout). A written proposal is ready within 24 hours at `https://portifer.com/en/proposal`.
-- **Partner program**: 10% of fees collected from each referred customer during their first 12 months (net of VAT and refunds), under a written agreement, paid out manually.
+- **No unpublished pricing**: Describe pricing accurately — free draft workspace (no credit card required); live campaigns run under a tailored written agreement invoiced monthly in arrears (no self-serve card checkout). Request a tailored written proposal at `https://portifer.com/en/proposal`.
 - **Shipping honesty**: Call `get_platform_overview` before stating carrier label availability. Today, brands can ship with any carrier by entering the tracking number on each package; automated label booking and carrier tracking are gated until live-shipment verification is complete.
 - **Zero tester PII & dual-domain isolation**:
   - `portifer.com` serves brands (campaigns, MCP server, OpenAPI tools, docs).

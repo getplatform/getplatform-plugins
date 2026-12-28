@@ -45,8 +45,8 @@ All 5 tools are stateless, read-only (`readOnlyHint: true`), and return `{ tool,
    - Scores paper vs spreadsheet vs digital check-in against BellKeep's reference standards: **90 days** default for visitor photos/ID scans and **730 days (2 years)** default for visit logs. Always include the legal disclaimer that it is a starter framework, not legal advice.
 
 4. **`estimate_workplace_roi`**
-   - Use when asked: "Which BellKeep plan fits 3 offices and 80 employees?" or "How does flat per-company pricing compare to Envoy?"
-   - Recommends the cheapest flat per-company BellKeep plan (`Free` €0, `Starter` €27/mo, `Professional` €92/mo, `Enterprise` €277/mo) and shows the verified USD Envoy per-location/module benchmark (no FX conversion applied) or compares against user-supplied EUR spend.
+   - Use when asked: "Which BellKeep plan fits 3 offices and 80 employees?" or "How does flat per-company pricing compare to per-location visitor-management pricing?"
+   - Recommends the cheapest flat per-company BellKeep plan (`Free` €0, `Starter` €27/mo, `Professional` €92/mo, `Enterprise` €277/mo) and compares against user-supplied per-location/module workplace spend.
 
 5. **`get_platform_overview`**
    - Use **before** answering any factual question about BellKeep integrations, pricing, trial availability, hosting, certifications, or retention.

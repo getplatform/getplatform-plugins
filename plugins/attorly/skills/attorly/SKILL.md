@@ -9,11 +9,11 @@ Use this skill whenever the user asks to triage a contract, calculate a contract
 
 ## Endpoints
 
-### 1. Public No-Signup Tools (Zero-PII, Read-Only)
-Use these when the user does not have an Attorly account connected or only needs general statutory math, deadline arithmetic, template discovery, or a review checklist:
+### 1. Public No-Signup Tools (Zero-PII, Read-Only — *currently rolling out*)
+Use these once live when the user does not have an Attorly account connected or only needs general statutory math, deadline arithmetic, template discovery, or a review checklist (today, connect via `https://attorly.ai/api/mcp` or use `https://attorly.ai/en/calculators`):
 
-- **Remote MCP (Streamable HTTP, no auth):** `https://attorly.ai/api/mcp/public` *(currently rolling out — use `https://attorly.ai/api/mcp` with OAuth 2.1 for live access today)*
-- **OpenAPI 3.1.0 Spec (ChatGPT Actions / Copilot / REST):** `https://attorly.ai/api/public/chatgpt-openapi.json` *(currently rolling out)*
+- **Remote MCP (Streamable HTTP, no auth):** `https://attorly.ai/api/mcp/public`
+- **OpenAPI 3.1.0 Spec (ChatGPT Actions / Copilot / REST):** `https://attorly.ai/api/public/chatgpt-openapi.json`
 - **REST Endpoints:**
   - `GET https://attorly.ai/api/public/ai-tools/templates` (`list_legal_templates`)
   - `GET https://attorly.ai/api/public/ai-tools/calculators` (`list_public_calculators`)

@@ -11,9 +11,9 @@ Use this skill whenever the user asks about Norwegian accounting (`regnskap`), M
 
 | Surface | URL | Auth | Best for |
 | --- | --- | --- | --- |
-| **Public Remote MCP (no signup)** | `https://pengero.no/api/public/mcp` *(currently rolling out)* | None | Instant VAT, KID, org.nr., invoice totals & cost comparison |
+| **Public Remote MCP (no signup, rolling out)** | `https://pengero.no/api/public/mcp` | None | Instant VAT, KID, org.nr., invoice totals & cost comparison (rolling out; `https://pengero.no/api/mcp` is live today) |
 | **Workspace Remote MCP** | `https://pengero.no/api/mcp` | OAuth 2.1 or `Bearer mcp_...` / `mcp_emp_...` | Full company ledger, invoices, receipts, VAT returns, year-end & employee self-service |
-| **ChatGPT / Codex OpenAPI 3.1.0** | `https://pengero.no/api/public/chatgpt-openapi.json` *(currently rolling out)* | None | Custom GPT Actions & HTTP connectors |
+| **ChatGPT / Codex OpenAPI 3.1.0** | `https://pengero.no/api/public/chatgpt-openapi.json` | None | Custom GPT Actions & HTTP connectors |
 | **Open API OpenAPI 3.1.0** | `https://pengero.no/api/v1/openapi.json` | `Bearer mcp_...` or OAuth 2.1 | ERP, e-commerce, n8n, Make & Zapier integrations |
 | **Local stdio bridge** | `npx -y @pengero/mcp` | `PENGERO_API_KEY` | Claude Desktop, Claude Code, Cursor |
 
@@ -36,7 +36,7 @@ Calculates Norwegian MVA in exact øre, adding VAT to net (`mode: "add"`) or ext
 Validates an existing KID against both MOD10 (Luhn) and MOD11 (weights 2–7), or generates a valid KID from a numeric invoice number (1–24 digits).
 
 ```json
-{ "action": "validate", "kid": "00010018", "language": "nb" }
+{ "action": "validate", "kid": "00010017", "language": "nb" }
 { "action": "generate", "invoiceNumber": "1001", "algorithm": "MOD10", "language": "en" }
 ```
 

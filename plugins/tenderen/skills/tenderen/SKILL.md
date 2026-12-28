@@ -9,20 +9,20 @@ Use this skill when a user asks to find public sector tenders, interpret CPV cod
 
 ## Choosing the Right Endpoint
 
-1. **No-signup public discovery** (zero auth, read-only — *currently rolling out; use `https://tenderen.com/api/mcp` with OAuth 2.1 for live access today*):
-   - Remote MCP (Streamable HTTP, `POST`): `https://tenderen.com/api/mcp/public` *(rolling out)*
+1. **No-signup public discovery** (zero auth, read-only — *currently rolling out*):
+   - Remote MCP (Streamable HTTP, `POST`): `https://tenderen.com/api/mcp/public`
      - `search_public_tenders`
      - `lookup_cpv_codes`
      - `search_public_buyers`
      - `get_procurement_thresholds`
-   - ChatGPT / Codex Actions OpenAPI 3.1.0: `https://tenderen.com/api/public/chatgpt-openapi.json` *(rolling out)*
+   - ChatGPT / Codex Actions OpenAPI 3.1.0: `https://tenderen.com/api/public/chatgpt-openapi.json`
      - `GET /api/public/tenders` (`searchPublicTenders`)
      - `GET /api/public/cpv/search` (`searchCpvCodes`)
      - `GET /api/public/cpv/{code}` (`getCpvCode`)
      - `GET /api/public/buyers` (`searchPublicBuyers`)
      - `GET /api/public/thresholds` (`getProcurementThresholds`)
 
-2. **Full workspace connector** (OAuth 2.1, available on every Tenderen plan — Free, Alerts, Pro, Enterprise):
+2. **Full workspace connector** (OAuth 2.1, available on eligible paid Tenderen plans — call `get_account_capabilities` to verify active scopes and plan features):
    - Remote MCP (Streamable HTTP, `POST`): `https://tenderen.com/api/mcp`
    - Start with `get_account_capabilities` to see active scopes and plan features.
    - Core tools: `search_tenders`, `get_tender`, `assess_tender_fit`, `list_pipeline`, `get_new_matches`, `search_market`, `get_buyer_profile`, `find_expiring_contracts`, `get_price_benchmark`, `track_tender`, `draft_bid`, `submit_bid`, `prepare_espd`, `chat_with_tender`, `search_company_library`, `manage_alerts`, `manage_collaborators`, `save_to_library`.
@@ -69,7 +69,7 @@ Use this skill when a user asks to find public sector tenders, interpret CPV cod
 ## Honesty & Coverage Rules
 
 - Tenderen syncs **Doffin** (Norway, every 15 minutes), **TED** (EU, every two hours), and **15 national portals** once daily (`BOAMP_FR`, `HILMA_FI`, `UDBUD_DK`, `TENDERNED_NL`, `PUBLICPROCUREMENT_BE`, `OEFFENTLICHEVERGABE_DE`, `FIND_A_TENDER_UK`, `CONTRACTS_FINDER_UK`, `PUBLIC_CONTRACTS_SCOTLAND`, `EZAMOWIENIA_PL`, `KOMMERSANNONS_SE`, `PLACSP_ES`, `SIMAP_CH`, `KIMDIS_GR`, `VVZ_CZ`).
-- **Sweden caveat**: Tenderen reads KommersAnnons and TED, not Sweden's other advertising databases (e.g. e-Avrop, Mercell TendSign, or Pabliq).
+- **Sweden caveat**: Tenderen reads KommersAnnons and TED in Sweden, not other private Swedish advertising databases.
 - Direct invitations published only inside a buyer's e-tendering tool (KGV) are not covered.
 - Do not fabricate tender counts, award counts, win probabilities, or legal claims.
 - Do not claim Tenderen is ISO 27001 certified (it is ISO 27001-ready, controls mapped to Annex A at `https://tenderen.com/en/security/controls`).
