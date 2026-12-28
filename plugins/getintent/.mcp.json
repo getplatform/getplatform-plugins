@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "getintent": {
+      "type": "http",
+      "url": "https://getintent.co/api/mcp"
+    }
+  }
+}

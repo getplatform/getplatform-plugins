@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bellkeep": {
+      "type": "http",
+      "url": "https://bellkeep.com/api/mcp"
+    }
+  }
+}

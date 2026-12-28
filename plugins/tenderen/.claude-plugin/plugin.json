@@ -1,0 +1,27 @@
+{
+  "name": "tenderen",
+  "displayName": "Tenderen",
+  "description": "European and Nordic public procurement - discover tenders, interpret CPV 2008 codes, evaluate buyers, verify EU/Nordic thresholds, qualify bids, and connect your workspace MCP (OAuth 2.1)",
+  "version": "1.0.0",
+  "author": {
+    "name": "GetPlatform",
+    "email": "plugins@getplatform.co",
+    "url": "https://tenderen.com"
+  },
+  "homepage": "https://tenderen.com",
+  "repository": "https://github.com/getplatform/getplatform-plugins",
+  "license": "MIT",
+  "keywords": [
+    "procurement",
+    "tenders",
+    "cpv",
+    "doffin",
+    "ted",
+    "nordic",
+    "europe",
+    "bid-management",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "privacyPolicyUrl": "https://tenderen.com/en/privacy"
+}

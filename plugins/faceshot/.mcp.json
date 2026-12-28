@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "faceshot": {
+      "type": "http",
+      "url": "https://faceshot.ai/api/mcp"
+    }
+  }
+}

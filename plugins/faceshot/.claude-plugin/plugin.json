@@ -1,0 +1,26 @@
+{
+  "name": "faceshot",
+  "displayName": "FaceShot",
+  "description": "Professional headshot planning - compare credit packs vs photographer quotes, explore 30 preset styles and 18 profession guides, and share LinkedIn/CV/team checklists via read-only remote MCP",
+  "version": "1.0.0",
+  "author": {
+    "name": "GetPlatform",
+    "email": "plugins@getplatform.co",
+    "url": "https://faceshot.ai"
+  },
+  "homepage": "https://faceshot.ai",
+  "repository": "https://github.com/getplatform/getplatform-plugins",
+  "license": "MIT",
+  "keywords": [
+    "headshots",
+    "linkedin",
+    "career",
+    "hr",
+    "team-headshots",
+    "photography",
+    "portraits",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "privacyPolicyUrl": "https://faceshot.ai/privacy"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "staying": {
+      "type": "http",
+      "url": "https://staying.co/api/mcp"
+    }
+  }
+}

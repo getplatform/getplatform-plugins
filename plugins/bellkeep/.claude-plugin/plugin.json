@@ -1,0 +1,26 @@
+{
+  "name": "bellkeep",
+  "displayName": "BellKeep",
+  "description": "Hybrid office capacity planning, meeting-room utilization and bottleneck analysis, GDPR visitor log retention checks, and workplace pricing comparison via read-only remote MCP",
+  "version": "1.0.0",
+  "author": {
+    "name": "GetPlatform",
+    "email": "plugins@getplatform.co",
+    "url": "https://bellkeep.com"
+  },
+  "homepage": "https://bellkeep.com",
+  "repository": "https://github.com/getplatform/getplatform-plugins",
+  "license": "MIT",
+  "keywords": [
+    "workplace",
+    "hybrid-office",
+    "meeting-rooms",
+    "visitor-management",
+    "gdpr",
+    "facilities",
+    "operations",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "privacyPolicyUrl": "https://bellkeep.com/privacy"
+}

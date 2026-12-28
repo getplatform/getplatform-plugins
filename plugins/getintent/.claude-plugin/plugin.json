@@ -1,0 +1,26 @@
+{
+  "name": "getintent",
+  "displayName": "GetIntent",
+  "description": "Google Ads and paid-campaign landing-page message-match audits, Claim-Guard checks, A/B holdout sample size calculator, and personalization playbooks via read-only remote MCP",
+  "version": "1.0.0",
+  "author": {
+    "name": "GetPlatform",
+    "email": "plugins@getplatform.co",
+    "url": "https://getintent.co"
+  },
+  "homepage": "https://getintent.co",
+  "repository": "https://github.com/getplatform/getplatform-plugins",
+  "license": "MIT",
+  "keywords": [
+    "cro",
+    "google-ads",
+    "message-match",
+    "landing-pages",
+    "ab-testing",
+    "personalization",
+    "marketing",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "privacyPolicyUrl": "https://getintent.co/privacy"
+}

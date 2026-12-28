@@ -1,0 +1,26 @@
+{
+  "name": "portifer",
+  "displayName": "Portifer",
+  "description": "Physical product seeding and in-home usage test (IHUT) planning - sample sizes, seeding cost/ROI models, timelines, and campaign brief templates via read-only remote MCP",
+  "version": "1.0.0",
+  "author": {
+    "name": "GetPlatform",
+    "email": "plugins@getplatform.co",
+    "url": "https://portifer.com"
+  },
+  "homepage": "https://portifer.com",
+  "repository": "https://github.com/getplatform/getplatform-plugins",
+  "license": "MIT",
+  "keywords": [
+    "product-seeding",
+    "ihut",
+    "creator-gifting",
+    "consumer-testing",
+    "ugc",
+    "ecommerce",
+    "roi",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "privacyPolicyUrl": "https://portifer.com/en/privacy"
+}

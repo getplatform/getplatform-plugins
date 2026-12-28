@@ -1,0 +1,26 @@
+{
+  "name": "shotvista",
+  "displayName": "ShotVista",
+  "description": "Real estate photography and property media planning - shoot pricing/ROI, MLS/AB-723/EU AI Act virtual staging disclosure checks, credit sizing, and listing checklists via read-only remote MCP",
+  "version": "1.0.0",
+  "author": {
+    "name": "GetPlatform",
+    "email": "plugins@getplatform.co",
+    "url": "https://shotvista.com"
+  },
+  "homepage": "https://shotvista.com",
+  "repository": "https://github.com/getplatform/getplatform-plugins",
+  "license": "MIT",
+  "keywords": [
+    "real-estate",
+    "photography",
+    "virtual-staging",
+    "mls",
+    "property-media",
+    "hdr",
+    "roi",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "privacyPolicyUrl": "https://shotvista.com/privacy"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "staying",
+  "displayName": "Staying",
+  "description": "Hospitality and vacation rental advisor - OTA commission savings, guest upsell revenue modeling, privacy-safe digital welcome book outlines, and PMS/plan fit via read-only remote MCP",
+  "version": "1.0.0",
+  "author": {
+    "name": "GetPlatform",
+    "email": "plugins@getplatform.co",
+    "url": "https://staying.co"
+  },
+  "homepage": "https://staying.co",
+  "repository": "https://github.com/getplatform/getplatform-plugins",
+  "license": "MIT",
+  "keywords": [
+    "hospitality",
+    "vacation-rental",
+    "hotels",
+    "cabins",
+    "direct-booking",
+    "welcome-book",
+    "ota",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "privacyPolicyUrl": "https://staying.co/privacy"
+}

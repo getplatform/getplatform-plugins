@@ -2,14 +2,50 @@
 
 Official Claude Code plugins for GetPlatform SaaS products.
 
-## Available Plugins
+## Installation
+
+### Add the GetPlatform Marketplace
+```
+/plugin marketplace add getplatform/getplatform-plugins
+```
+
+### Install Product Plugins
+```
+/plugin install attorly@getplatform
+/plugin install pengero@getplatform
+/plugin install tenderen@getplatform
+/plugin install getintent@getplatform
+/plugin install portifer@getplatform
+/plugin install bellkeep@getplatform
+/plugin install faceshot@getplatform
+/plugin install shotvista@getplatform
+/plugin install staying@getplatform
+/plugin install getcookies@getplatform
+```
+
+## Active Product Plugins (Skills + Remote MCP)
+
+| Plugin | Product | Remote MCP | Auth | Install |
+| --- | --- | --- | --- | --- |
+| `attorly` | [Attorly](https://attorly.ai) — Contract review triage, notice-period deadlines, Nordic late-payment interest & legal templates ([Privacy](https://attorly.ai/en/privacy)) | `https://attorly.ai/api/mcp` | OAuth 2.1 | `/plugin install attorly@getplatform` |
+| `pengero` | [Pengero](https://pengero.no) — Norwegian accounting, MVA/VAT, KID, org.nr. & EHF 3.0 / Peppol invoicing ([Privacy](https://pengero.no/personvern)) | `https://pengero.no/api/mcp` | OAuth 2.1 | `/plugin install pengero@getplatform` |
+| `tenderen` | [Tenderen](https://tenderen.com) — European & Nordic public procurement, CPV 2008, buyers & thresholds ([Privacy](https://tenderen.com/en/privacy)) | `https://tenderen.com/api/mcp` | OAuth 2.1 | `/plugin install tenderen@getplatform` |
+| `getintent` | [GetIntent](https://getintent.co) — Google Ads message-match audits, Claim Guard & A/B sample sizing ([Privacy](https://getintent.co/privacy)) | `https://getintent.co/api/mcp` | None (read-only) | `/plugin install getintent@getplatform` |
+| `portifer` | [Portifer](https://portifer.com) — Physical product seeding, IHUT sizing, ROI modeling & templates ([Privacy](https://portifer.com/en/privacy)) | `https://portifer.com/api/mcp` | None (read-only) | `/plugin install portifer@getplatform` |
+| `bellkeep` | [BellKeep](https://bellkeep.com) — Hybrid office capacity, room utilization & GDPR visitor checks ([Privacy](https://bellkeep.com/privacy)) | `https://bellkeep.com/api/mcp` | None (read-only) | `/plugin install bellkeep@getplatform` |
+| `faceshot` | [FaceShot](https://faceshot.ai) — Headshot planning, style/profession guides & cost comparisons ([Privacy](https://faceshot.ai/privacy)) | `https://faceshot.ai/api/mcp` | None (read-only) | `/plugin install faceshot@getplatform` |
+| `shotvista` | [ShotVista](https://shotvista.com) — Real estate shoot pricing/ROI & virtual staging disclosure checks ([Privacy](https://shotvista.com/privacy)) | `https://shotvista.com/api/mcp` | None (read-only) | `/plugin install shotvista@getplatform` |
+| `staying` | [Staying](https://staying.co) — OTA commission savings, upsell modeling & welcome book outlines ([Privacy](https://staying.co/privacy)) | `https://staying.co/api/mcp` | None (read-only) | `/plugin install staying@getplatform` |
+| `getcookies` | [GetCookies](https://getcookies.co) — Cookie audits, Consent Mode v2 & CMP setup skill + legacy stdio MCP ([Privacy](https://getcookies.co/privacy)) | Legacy stdio (`./mcp/server.js`) / `getcookies-mcp` | API key (for workspace tools) | `/plugin install getcookies@getplatform` |
+
+> **Note:** Read-only planning and reference tools require no account or API key. Outputs from legal, tax, accounting, and compliance skills are informational only — not legal, tax, or accounting advice.
+
+## Additional Marketplace Plugins
 
 ### GetCookies
 Cookie consent management platform integration:
-- `/getcookies-scan` - Scan domains for cookies
-- `/getcookies-widget` - Configure consent banners
-- `/getcookies-compliance` - Check GDPR/CCPA compliance
-- `/getcookies-declare` - Generate cookie declarations
+- Skill: `skills/getcookies/SKILL.md` (cookie audits, Consent Mode v2, jurisdiction mapping, CMP setup)
+- Legacy commands documented in `docs/`: `getcookies-scan`, `getcookies-widget`, `getcookies-compliance`, `getcookies-declare`
 
 ### GetMailer
 Email marketing & deliverability platform:
@@ -18,6 +54,14 @@ Email marketing & deliverability platform:
 - `/getmailer-reputation` - Check sending reputation
 - `/getmailer-domain` - Verify sending domains
 
+### Other Existing Plugins
+- `getchannel` — Multi-channel ad management
+- `getpoas` — Profit on Ad Spend tracking
+- `getfeeder` — Product feed management
+- `getanswers` — AI knowledge base
+- `calltracker` — Call tracking & analytics
+- `leadyen` — B2B sales intelligence
+
 ### Ad Effectiveness
 Evaluate and brief advertising creative with System1 Group science (no product API required):
 - Fame / Feeling / Fluency framework and 1–5 Star rating calibration
@@ -25,27 +69,9 @@ Evaluate and brief advertising creative with System1 Group science (no product A
 - AI-render video ad briefs (Higgsfield / Veo / Runway / Sora) as self-contained paste docs
 - Right-brain / left-brain render scorecard to score every generated shot before spend
 
-## Installation
-
-### Add the GetPlatform Marketplace
-```
-/plugin marketplace add getplatform/getplatform-plugins
-```
-
-### Install Individual Plugins
-```
-/plugin install getcookies@getplatform
-/plugin install getmailer@getplatform
-```
-
-### Install All Plugins
-```
-/plugin install getcookies@getplatform getmailer@getplatform
-```
-
 ## Configuration
 
-Both plugins require API keys. Set them in your environment or `.claude/settings.json`:
+Legacy stdio plugins (such as `getcookies`, `getmailer`, `getchannel`, `getpoas`, `getfeeder`, `getanswers`, `calltracker`, and `leadyen`) use API keys configured in your environment or `.claude/settings.json`:
 
 ```json
 {
@@ -58,9 +84,9 @@ Both plugins require API keys. Set them in your environment or `.claude/settings
 
 ## Links
 
+- [GetPlatform](https://getplatform.co) - SaaS Venture Studio
 - [GetCookies](https://getcookies.co) - Cookie Consent Management
 - [GetMailer](https://getmailer.co) - Email Marketing Platform
-- [GetPlatform](https://getplatform.co) - SaaS Venture Studio
 
 ## License
 

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "attorly": {
+      "type": "http",
+      "url": "https://attorly.ai/api/mcp"
+    }
+  }
+}

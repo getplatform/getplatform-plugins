@@ -14,63 +14,243 @@
       "source": "./plugins/getcookies",
       "description": "Cookie consent management - scan domains, configure widgets, check GDPR/CCPA compliance",
       "version": "1.0.0",
-      "tags": ["privacy", "gdpr", "cookies", "consent", "compliance"]
+      "tags": [
+        "privacy",
+        "gdpr",
+        "cookies",
+        "consent",
+        "compliance"
+      ]
     },
     {
       "name": "getmailer",
       "source": "./plugins/getmailer",
       "description": "Email marketing & deliverability - send emails, manage templates, monitor reputation",
       "version": "1.0.0",
-      "tags": ["email", "marketing", "smtp", "templates", "deliverability"]
+      "tags": [
+        "email",
+        "marketing",
+        "smtp",
+        "templates",
+        "deliverability"
+      ]
     },
     {
       "name": "getchannel",
       "source": "./plugins/getchannel",
       "description": "Multi-channel ad management - Google, Meta, TikTok, LinkedIn campaigns from your IDE",
       "version": "1.0.0",
-      "tags": ["advertising", "google-ads", "meta-ads", "campaigns", "marketing"]
+      "tags": [
+        "advertising",
+        "google-ads",
+        "meta-ads",
+        "campaigns",
+        "marketing"
+      ]
     },
     {
       "name": "getpoas",
       "source": "./plugins/getpoas",
       "description": "Profit on Ad Spend tracking - calculate true profitability of ad campaigns",
       "version": "1.0.0",
-      "tags": ["poas", "roas", "analytics", "profitability", "ecommerce"]
+      "tags": [
+        "poas",
+        "roas",
+        "analytics",
+        "profitability",
+        "ecommerce"
+      ]
     },
     {
       "name": "getfeeder",
       "source": "./plugins/getfeeder",
       "description": "Product feed management - sync to Google Shopping, Meta Catalog, TikTok Shop",
       "version": "1.0.0",
-      "tags": ["product-feeds", "google-shopping", "ecommerce", "catalog"]
+      "tags": [
+        "product-feeds",
+        "google-shopping",
+        "ecommerce",
+        "catalog"
+      ]
     },
     {
       "name": "getanswers",
       "source": "./plugins/getanswers",
       "description": "AI knowledge base - train chatbots, answer questions, manage documentation",
       "version": "1.0.0",
-      "tags": ["ai", "chatbot", "knowledge-base", "faq", "customer-support"]
+      "tags": [
+        "ai",
+        "chatbot",
+        "knowledge-base",
+        "faq",
+        "customer-support"
+      ]
     },
     {
       "name": "calltracker",
       "source": "./plugins/calltracker",
       "description": "Call tracking & analytics - track calls, recordings, attribution",
       "version": "1.0.0",
-      "tags": ["call-tracking", "analytics", "phone", "attribution", "sales"]
+      "tags": [
+        "call-tracking",
+        "analytics",
+        "phone",
+        "attribution",
+        "sales"
+      ]
     },
     {
       "name": "leadyen",
       "source": "./plugins/leadyen",
       "description": "B2B sales intelligence - find leads, enrich contacts, automate outreach",
       "version": "1.0.0",
-      "tags": ["sales", "leads", "b2b", "prospecting", "enrichment"]
+      "tags": [
+        "sales",
+        "leads",
+        "b2b",
+        "prospecting",
+        "enrichment"
+      ]
     },
     {
       "name": "ad-effectiveness",
       "source": "./plugins/ad-effectiveness",
       "description": "Evaluate ad creative and brief AI-generated video ads with System1 science - Fame/Feeling/Fluency, Fluent Devices, and a right-brain/left-brain render scorecard",
       "version": "1.0.0",
-      "tags": ["advertising", "creative", "system1", "brand", "video-ads", "fluent-device"]
+      "tags": [
+        "advertising",
+        "creative",
+        "system1",
+        "brand",
+        "video-ads",
+        "fluent-device"
+      ]
+    },
+    {
+      "name": "attorly",
+      "source": "./plugins/attorly",
+      "description": "Contract review triage, notice-period deadlines across 13 jurisdictions, statutory late-payment interest (NO/SE/DK), legal templates, and OAuth 2.1 workspace MCP",
+      "version": "1.0.0",
+      "tags": [
+        "legal",
+        "contracts",
+        "deadlines",
+        "compliance",
+        "nordic",
+        "mcp"
+      ]
+    },
+    {
+      "name": "pengero",
+      "source": "./plugins/pengero",
+      "description": "Norwegian accounting and invoicing - MVA/VAT, KID (MOD10/MOD11), org.nr. validation, EHF 3.0 / Peppol, and OAuth 2.1 workspace MCP",
+      "version": "1.0.0",
+      "tags": [
+        "accounting",
+        "norway",
+        "invoicing",
+        "vat",
+        "ehf",
+        "mcp"
+      ]
+    },
+    {
+      "name": "tenderen",
+      "source": "./plugins/tenderen",
+      "description": "European and Nordic public procurement - tender discovery, CPV 2008 lookup, buyer evaluation, EU/Nordic thresholds, and OAuth 2.1 workspace MCP",
+      "version": "1.0.0",
+      "tags": [
+        "procurement",
+        "tenders",
+        "cpv",
+        "nordic",
+        "b2g",
+        "mcp"
+      ]
+    },
+    {
+      "name": "getintent",
+      "source": "./plugins/getintent",
+      "description": "Google Ads landing-page message-match audits, Claim-Guard checks, A/B sample size calculator, and playbooks via read-only remote MCP",
+      "version": "1.0.0",
+      "tags": [
+        "marketing",
+        "cro",
+        "google-ads",
+        "landing-pages",
+        "ab-testing",
+        "mcp"
+      ]
+    },
+    {
+      "name": "portifer",
+      "source": "./plugins/portifer",
+      "description": "Physical product seeding and IHUT planning - sample sizes, seeding cost/ROI models, timelines, and templates via read-only remote MCP",
+      "version": "1.0.0",
+      "tags": [
+        "marketing",
+        "product-seeding",
+        "ihut",
+        "ecommerce",
+        "testing",
+        "mcp"
+      ]
+    },
+    {
+      "name": "bellkeep",
+      "source": "./plugins/bellkeep",
+      "description": "Hybrid office capacity, meeting-room utilization, GDPR visitor log retention checks, and pricing comparison via read-only remote MCP",
+      "version": "1.0.0",
+      "tags": [
+        "workplace",
+        "office-ops",
+        "meeting-rooms",
+        "gdpr",
+        "facilities",
+        "mcp"
+      ]
+    },
+    {
+      "name": "faceshot",
+      "source": "./plugins/faceshot",
+      "description": "Professional headshot planning - cost comparisons, 30 styles, 18 profession guides, and profile checklists via read-only remote MCP",
+      "version": "1.0.0",
+      "tags": [
+        "headshots",
+        "linkedin",
+        "career",
+        "hr",
+        "photography",
+        "mcp"
+      ]
+    },
+    {
+      "name": "shotvista",
+      "source": "./plugins/shotvista",
+      "description": "Real estate shoot pricing/ROI, MLS/AB-723/EU AI Act virtual staging disclosure checks, and listing checklists via read-only remote MCP",
+      "version": "1.0.0",
+      "tags": [
+        "real-estate",
+        "photography",
+        "virtual-staging",
+        "mls",
+        "media",
+        "mcp"
+      ]
+    },
+    {
+      "name": "staying",
+      "source": "./plugins/staying",
+      "description": "OTA commission savings, guest upsell modeling, digital welcome book outlines, and PMS/plan fit via read-only remote MCP",
+      "version": "1.0.0",
+      "tags": [
+        "hospitality",
+        "vacation-rental",
+        "hotels",
+        "direct-booking",
+        "travel",
+        "mcp"
+      ]
     }
   ],
   "repository": "https://github.com/getplatform/getplatform-plugins",

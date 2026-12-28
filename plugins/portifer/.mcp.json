@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "portifer": {
+      "type": "http",
+      "url": "https://portifer.com/api/mcp"
+    }
+  }
+}

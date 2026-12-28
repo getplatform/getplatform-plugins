@@ -1,0 +1,27 @@
+{
+  "name": "pengero",
+  "displayName": "Pengero",
+  "description": "Norwegian accounting and invoicing - MVA/VAT, KID (MOD10/MOD11), org.nr. validation, EHF 3.0 / Peppol invoicing, and authenticated company ledger MCP (OAuth 2.1, bilingual NO/EN)",
+  "version": "1.0.0",
+  "author": {
+    "name": "GetPlatform",
+    "email": "plugins@getplatform.co",
+    "url": "https://pengero.no"
+  },
+  "homepage": "https://pengero.no",
+  "repository": "https://github.com/getplatform/getplatform-plugins",
+  "license": "MIT",
+  "keywords": [
+    "accounting",
+    "norway",
+    "vat",
+    "mva",
+    "kid",
+    "ehf",
+    "peppol",
+    "invoicing",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "privacyPolicyUrl": "https://pengero.no/personvern"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "attorly",
+  "displayName": "Attorly",
+  "description": "Contract review triage, calendar-arithmetic notice-period deadlines across 13 jurisdictions, statutory late-payment interest (NO/SE/DK), European legal templates, and authenticated AI legal workspace MCP (OAuth 2.1)",
+  "version": "1.0.0",
+  "author": {
+    "name": "GetPlatform",
+    "email": "plugins@getplatform.co",
+    "url": "https://attorly.ai"
+  },
+  "homepage": "https://attorly.ai",
+  "repository": "https://github.com/getplatform/getplatform-plugins",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "contracts",
+    "deadlines",
+    "late-interest",
+    "templates",
+    "nordic",
+    "europe",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "privacyPolicyUrl": "https://attorly.ai/en/privacy"
+}

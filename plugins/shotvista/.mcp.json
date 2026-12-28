@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shotvista": {
+      "type": "http",
+      "url": "https://shotvista.com/api/mcp"
+    }
+  }
+}
